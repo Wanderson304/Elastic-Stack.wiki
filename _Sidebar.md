@@ -1,2 +1,0 @@
-
-Kibana é uma ferramenta open-source de exploração e visualização de dados. É especializada em grandes volumes de dados em tempo real e streaming. O software torna mais fácil e compreensível a interpretação de grandes e complexos fluxos de dados.
